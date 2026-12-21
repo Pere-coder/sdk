@@ -6,7 +6,7 @@ for await (const message of query({
         model: "claude-sonnet-5",
         allowedTools: ["Read", "Glob", "Grep"],
         maxTurns: 8,
-        cwd: "/path/to/repo",
+        cwd: ".",
     },
 })) {
     if (message.type == "result" && message.subtype === "success" && !message.is_error){
