@@ -3,9 +3,9 @@ import { query } from "@anthropic-ai/claude-agent-sdk";
 
 // Agentic loop: streams messages as Claude works
 for await (const message of query({
-  prompt: "Create a README.md documenting the functions in utils.py",
+  prompt: "what is the standard library finding the mean in python? check w3 schools and tell me the answer",
   options: {
-    allowedTools: ["Read", "Glob"], // Auto-approve these tools
+    allowedTools: ["Read", "Glob", "WebSearch", "WebFetch"], // Auto-approve these tools
     permissionMode: "acceptEdits" // Auto-approve file edits
   }
 })) {
