@@ -43,3 +43,7 @@ export function updateTodo(id: number, updatedTodo: Partial<Todo>): Todo[] {
     return todos.map(todo=> todo.id === id ? {...todo, ...updatedTodo} : todo);
 
 }
+
+export function deleteTodo(id: number): Todo[] {
+    return todos.filter(todo => todo.id !== id);
+}
