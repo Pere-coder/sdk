@@ -3,7 +3,7 @@ import { query } from "@anthropic-ai/claude-agent-sdk";
 
 // Agentic loop: streams messages as Claude works
 for await (const message of query({
-  prompt: "Add type hints to all functions in utils.py",
+  prompt: "Create a README.md documenting the functions in utils.py",
   options: {
     allowedTools: ["Read", "Glob"], // Auto-approve these tools
     permissionMode: "acceptEdits" // Auto-approve file edits
